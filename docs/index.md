@@ -7,8 +7,7 @@ date: 2020-09-27
 
 ## About RADL
 
-I get angry when I hear, "Deep learning will do everything!".
+Deep learning is remarkably powerful, yet I remain skeptical whenever I hear that "deep learning will solve everything."
 
-Let me provide a bunch of cases that deep learning can not handle.
-Then I will share the efforts to solve them in better ways.
+In this blog, I explore cases where standard deep learning approaches fall short, and share ideas and research aimed at addressing those limitations in more principled ways.
 
