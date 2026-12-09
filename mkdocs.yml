@@ -9,10 +9,28 @@ theme:
   name: 'material'
   # language: kr
 
+plugins:
+  - search
+  - obsidian-marp:
+      sync_folders:
+        - source: "/Users/jk/Documents/Obsidian/PP - RL/Git"
+          target: "Git"
+          include: ["*.md", "*.png", "*.jpg", "*.jpeg", "*.webp", "*.svg"]
+          recursive: false
+      marp_cache_dir: ".cache/marp"
+      marp_cmd: ["npx", "-y", "@marp-team/marp-cli"]
+      convert_wikilinks: true
+      slides_subdir: "slides"
+
 markdown_extensions:
   - meta
   - pymdownx.arithmatex:
       generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_div_format
 
 extra:
   disqus: jongkyu-kim
@@ -21,5 +39,5 @@ use_directory_urls: false
 
 extra_javascript:
   - javascripts/config.js
-  - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
